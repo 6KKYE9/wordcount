@@ -4,9 +4,10 @@
 // 全程只用标准库：os（读文件/管道）、bufio（高效按行读）、strings（切词/清洗）、sort（排序）。
 //
 // 用法：
-//   wordcount -file 文章.txt          # 统计某个文件
-//   type 文章.txt | wordcount -top 10 # 从管道读，只看出现最多的 10 个词
-//   wordcount                          # 不传 -file 就等你粘贴文本，按 Ctrl+Z 结束（Windows）
+//
+//	wordcount -file 文章.txt          # 统计某个文件
+//	type 文章.txt | wordcount -top 10 # 从管道读，只看出现最多的 10 个词
+//	wordcount                          # 不传 -file 就等你粘贴文本，按 Ctrl+Z 结束（Windows）
 package main
 
 import (
